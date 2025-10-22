@@ -190,10 +190,6 @@ pumpfun-amm-bundler-volume-maker/
    - Increase Jito fee if bundles are being rejected
    - Check Jito network status
 
-## Contact
-
-Have any questions or need help? Contact here:
-
 
 ## License
 
