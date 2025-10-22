@@ -193,8 +193,7 @@ pumpfun-amm-bundler-volume-maker/
 ## Contact
 
 Have any questions or need help? Contact here:
-- [Telegram](https://t.me/mylord1_1)
-- [Twitter](https://x.com/michalstefanow)
+
 
 ## License
 
